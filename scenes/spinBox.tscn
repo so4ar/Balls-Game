@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bhooljn6i1kup"]
+
+[ext_resource type="Script" uid="uid://cu2y15lvno780" path="res://scripts/spin_box.gd" id="1_8dgk1"]
+[ext_resource type="Texture2D" uid="uid://dl8g67iljibi8" path="res://assets/icon.svg" id="1_xwo5b"]
+[ext_resource type="Texture2D" uid="uid://cvfbf2yhxsy1n" path="res://assets/ball.png" id="3_3rf8e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oq5cr"]
+size = Vector2(128, 128)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1316580234]
+script = ExtResource("1_8dgk1")
+
+[node name="Box" type="Sprite2D" parent="." unique_id=1519994677]
+position = Vector2(250, 0)
+texture = ExtResource("1_xwo5b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1894080108]
+position = Vector2(250, 0)
+shape = SubResource("RectangleShape2D_oq5cr")
+
+[node name="Pivot" type="Sprite2D" parent="." unique_id=1553549145]
+texture = ExtResource("3_3rf8e")
