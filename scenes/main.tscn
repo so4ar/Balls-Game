@@ -1,23 +1,27 @@
-[gd_scene format=3 uid="uid://cemdvi237vmk3"]
+[gd_scene format=3 uid="uid://x65g4o4irlb7"]
 
 [ext_resource type="PackedScene" uid="uid://ddxs1fs28dayu" path="res://scenes/box.tscn" id="1_0wfyh"]
-[ext_resource type="PackedScene" uid="uid://s6tcae3jkkre" path="res://scenes/char.tscn" id="2_sugp2"]
-[ext_resource type="PackedScene" uid="uid://bhooljn6i1kup" path="res://scenes/spinBox.tscn" id="3_sugp2"]
+[ext_resource type="Script" uid="uid://b0c30i7r73nn4" path="res://scripts/ball_spawner.gd" id="1_sugp2"]
 
-[node name="Node2D" type="Node2D" unique_id=953448966]
+[node name="Main" type="Node2D" unique_id=549915397]
 
-[node name="StaticBody2D" parent="." unique_id=1316580234 instance=ExtResource("1_0wfyh")]
-position = Vector2(509, 125)
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2004760298]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.19687498, 0.19687498, 0.19687498, 1)
 
-[node name="CharacterBody2D" parent="." unique_id=1051309070 instance=ExtResource("2_sugp2")]
-position = Vector2(140, 205)
+[node name="BallSpawner" type="Node2D" parent="." unique_id=1570277947]
+position = Vector2(582, 207)
+script = ExtResource("1_sugp2")
 
-[node name="StaticBody2D2" parent="." unique_id=1278183332 instance=ExtResource("1_0wfyh")]
-position = Vector2(284, 303)
+[node name="Box" parent="." unique_id=1316580234 instance=ExtResource("1_0wfyh")]
+position = Vector2(122, 502)
+scale = Vector2(0.395, 7.08)
 
-[node name="StaticBody2D3" parent="." unique_id=825482255 instance=ExtResource("1_0wfyh")]
-position = Vector2(1156, 330)
-scale = Vector2(1, 5.285)
+[node name="Box2" parent="." unique_id=1379829770 instance=ExtResource("1_0wfyh")]
+position = Vector2(952.99994, 931)
+scale = Vector2(13.38, 0.395)
 
-[node name="StaticBody2D4" parent="." unique_id=129717031 instance=ExtResource("3_sugp2")]
-position = Vector2(681, 502)
+[node name="Box3" parent="." unique_id=2028826077 instance=ExtResource("1_0wfyh")]
+position = Vector2(1800, 502)
+scale = Vector2(0.395, 7.08)

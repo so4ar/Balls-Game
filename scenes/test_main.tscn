@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cemdvi237vmk3"]
+
+[ext_resource type="PackedScene" uid="uid://ddxs1fs28dayu" path="res://scenes/box.tscn" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://s6tcae3jkkre" path="res://scenes/char.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://bhooljn6i1kup" path="res://scenes/spinBox.tscn" id="3_sugp2"]
+
+[node name="Node2D" type="Node2D" unique_id=953448966]
+
+[node name="StaticBody2D" parent="." unique_id=1316580234 instance=ExtResource("1_0wfyh")]
+position = Vector2(509, 125)
+
+[node name="CharacterBody2D" parent="." unique_id=1051309070 instance=ExtResource("2_sugp2")]
+position = Vector2(140, 205)
+
+[node name="StaticBody2D2" parent="." unique_id=1278183332 instance=ExtResource("1_0wfyh")]
+position = Vector2(284, 303)
+
+[node name="StaticBody2D3" parent="." unique_id=825482255 instance=ExtResource("1_0wfyh")]
+position = Vector2(1156, 330)
+scale = Vector2(1, 5.285)
+
+[node name="StaticBody2D4" parent="." unique_id=129717031 instance=ExtResource("3_sugp2")]
+position = Vector2(681, 502)
