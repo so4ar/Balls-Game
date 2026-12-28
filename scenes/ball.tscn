@@ -3,11 +3,18 @@
 [ext_resource type="Texture2D" uid="uid://cvfbf2yhxsy1n" path="res://assets/ball.png" id="1_7s4qf"]
 [ext_resource type="Script" uid="uid://bfqmydiwjo5at" path="res://scripts/ball.gd" id="1_cxlvu"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cxlvu"]
+friction = 0.0
+bounce = 1.0
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_n1dj2"]
 radius = 22.022715
 
 [node name="Ball" type="RigidBody2D" unique_id=966839243]
 collision_mask = 129
+physics_material_override = SubResource("PhysicsMaterial_cxlvu")
+gravity_scale = 0.0
+linear_damp_mode = 1
 script = ExtResource("1_cxlvu")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1968744878]

@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://b0c30i7r73nn4" path="res://scripts/ball_spawner.gd" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://kgab36su84ly" path="res://scenes/green_box.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://cdxogdktcnm23" path="res://scenes/red_box.tscn" id="4_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://7uf8klms2mep" path="res://scenes/spin_box.tscn" id="6_tefeu"]
 
 [node name="Main" type="Node2D" unique_id=549915397]
 script = ExtResource("1_jyhfs")
@@ -15,26 +16,43 @@ offset_bottom = 1080.0
 color = Color(0.118749976, 0.118749976, 0.118749976, 1)
 
 [node name="BallSpawner" type="Node2D" parent="." unique_id=1570277947]
-position = Vector2(582, 207)
+position = Vector2(370, 540)
 script = ExtResource("1_sugp2")
 
-[node name="Box" parent="." unique_id=1316580234 instance=ExtResource("1_0wfyh")]
-position = Vector2(122, 502)
-scale = Vector2(0.395, 7.08)
-
-[node name="Box2" parent="." unique_id=1379829770 instance=ExtResource("1_0wfyh")]
-position = Vector2(952.99994, 931)
-scale = Vector2(13.38, 0.395)
-
-[node name="Box3" parent="." unique_id=2028826077 instance=ExtResource("1_0wfyh")]
-position = Vector2(1800, 502)
-scale = Vector2(0.395, 7.08)
-
 [node name="RedBox" parent="." unique_id=420971375 instance=ExtResource("4_tbgi4")]
-position = Vector2(1686.0001, 797.00006)
-rotation = 2.172935
-scale = Vector2(8.785, 1)
+position = Vector2(1900, 540)
+rotation = 1.5707964
+scale = Vector2(28.355, 1)
 
 [node name="GreenBox" parent="." unique_id=19636029 instance=ExtResource("4_jyhfs")]
-position = Vector2(478.045, 911.12)
+position = Vector2(1720, 540)
+rotation = 1.5707964
 scale = Vector2(7.5, 1)
+
+[node name="Box" parent="." unique_id=1316580234 instance=ExtResource("1_0wfyh")]
+position = Vector2(960, 1080)
+scale = Vector2(15.25, 1)
+
+[node name="Box2" parent="." unique_id=1445906310 instance=ExtResource("1_0wfyh")]
+position = Vector2(960, 0)
+rotation = 3.1415927
+scale = Vector2(15.25, 1)
+
+[node name="Box3" parent="." unique_id=717946588 instance=ExtResource("1_0wfyh")]
+position = Vector2(0, 540)
+rotation = 1.5707964
+scale = Vector2(9.48, 1)
+
+[node name="Box4" parent="." unique_id=985484748 instance=ExtResource("1_0wfyh")]
+position = Vector2(1920, 540)
+rotation = -1.5707964
+scale = Vector2(9.48, 1)
+
+[node name="Box5" parent="." unique_id=499550747 instance=ExtResource("1_0wfyh")]
+position = Vector2(1726.15, 540)
+rotation = -1.5707964
+scale = Vector2(6.205, 0.35)
+
+[node name="SpinBox" parent="." unique_id=620484977 instance=ExtResource("6_tefeu")]
+position = Vector2(1046, 540)
+scale = Vector2(4.12, 0.275)
