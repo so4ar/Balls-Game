@@ -1,14 +1,21 @@
 [gd_scene format=3 uid="uid://b02ynnw41oert"]
 
 [ext_resource type="Texture2D" uid="uid://cvfbf2yhxsy1n" path="res://assets/ball.png" id="1_7s4qf"]
+[ext_resource type="Script" uid="uid://bfqmydiwjo5at" path="res://scripts/ball.gd" id="1_cxlvu"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_n1dj2"]
 radius = 22.022715
 
 [node name="Ball" type="RigidBody2D" unique_id=966839243]
+collision_mask = 129
+script = ExtResource("1_cxlvu")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1968744878]
 texture = ExtResource("1_7s4qf")
 
 [node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1157239845]
 shape = SubResource("CircleShape2D_n1dj2")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=262998748]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

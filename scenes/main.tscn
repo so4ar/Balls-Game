@@ -1,14 +1,18 @@
 [gd_scene format=3 uid="uid://x65g4o4irlb7"]
 
 [ext_resource type="PackedScene" uid="uid://ddxs1fs28dayu" path="res://scenes/box.tscn" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://dmoaneerkgpem" path="res://scripts/main.gd" id="1_jyhfs"]
 [ext_resource type="Script" uid="uid://b0c30i7r73nn4" path="res://scripts/ball_spawner.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://kgab36su84ly" path="res://scenes/green_box.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cdxogdktcnm23" path="res://scenes/red_box.tscn" id="4_tbgi4"]
 
 [node name="Main" type="Node2D" unique_id=549915397]
+script = ExtResource("1_jyhfs")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2004760298]
 offset_right = 1920.0
 offset_bottom = 1080.0
-color = Color(0.19687498, 0.19687498, 0.19687498, 1)
+color = Color(0.118749976, 0.118749976, 0.118749976, 1)
 
 [node name="BallSpawner" type="Node2D" parent="." unique_id=1570277947]
 position = Vector2(582, 207)
@@ -25,3 +29,12 @@ scale = Vector2(13.38, 0.395)
 [node name="Box3" parent="." unique_id=2028826077 instance=ExtResource("1_0wfyh")]
 position = Vector2(1800, 502)
 scale = Vector2(0.395, 7.08)
+
+[node name="RedBox" parent="." unique_id=420971375 instance=ExtResource("4_tbgi4")]
+position = Vector2(1686.0001, 797.00006)
+rotation = 2.172935
+scale = Vector2(8.785, 1)
+
+[node name="GreenBox" parent="." unique_id=19636029 instance=ExtResource("4_jyhfs")]
+position = Vector2(478.045, 911.12)
+scale = Vector2(7.5, 1)
