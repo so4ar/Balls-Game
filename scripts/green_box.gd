@@ -3,3 +3,4 @@ extends Area2D
 func _on_body_entered(body: Node2D) -> void:
 	body.queue_free()
 	EventBus.spawn_ball.emit(green_multi)
+	$AudioStreamPlayer2D.play()
