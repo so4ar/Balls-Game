@@ -27,7 +27,7 @@ scale = Vector2(28.355, 1)
 [node name="GreenBox" parent="." unique_id=19636029 instance=ExtResource("4_jyhfs")]
 position = Vector2(1720, 540)
 rotation = 1.5707964
-scale = Vector2(7.5, 1)
+scale = Vector2(9.075, 1)
 
 [node name="Box" parent="." unique_id=1316580234 instance=ExtResource("1_0wfyh")]
 position = Vector2(960, 1080)
@@ -51,7 +51,7 @@ scale = Vector2(9.48, 1)
 [node name="Box5" parent="." unique_id=499550747 instance=ExtResource("1_0wfyh")]
 position = Vector2(1726.15, 540)
 rotation = -1.5707964
-scale = Vector2(6.205, 0.35)
+scale = Vector2(6.395, 0.35)
 
 [node name="SpinBox" parent="." unique_id=620484977 instance=ExtResource("6_tefeu")]
 position = Vector2(1046, 540)
