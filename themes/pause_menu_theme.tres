@@ -1,0 +1,8 @@
+[gd_resource type="Theme" format=3 uid="uid://mjnndkma1857"]
+
+[resource]
+Button/font_sizes/font_size = 75
+Label/font_sizes/font_size = 80
+LineEdit/constants/minimum_character_width = 4
+LineEdit/font_sizes/font_size = 50
+SpinBox/constants/buttons_width = 30

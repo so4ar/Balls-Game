@@ -6,11 +6,18 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("Pause"):
 		EventBus.toggle_pause.emit()
-	
+
+	if Input.is_action_just_pressed("Clear"):
+		EventBus.die.emit()
+
 	# Pod tym caly input ktory ma byc ignorowany podczas pauzy
-	elif Global.paused:
+	if Global.paused:
 		return
 	
-	elif Input.is_action_just_pressed("Space"):
-		EventBus.spawn_ball.emit(1)
+	if Global.space_hold:
+		if Input.is_action_pressed("Space"):
+			EventBus.spawn_ball.emit(1)
+	else:
+		if Input.is_action_just_pressed("Space"):
+			EventBus.spawn_ball.emit(1)
 	

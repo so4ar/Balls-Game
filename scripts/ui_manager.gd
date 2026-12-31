@@ -1,7 +1,14 @@
 extends CanvasLayer
 
+@onready var balls_count_lable = $BallCount
+@onready var fps_lable = $FPS
+
 func _ready() -> void:
 	EventBus.toggle_pause.connect(on_toggle_pause)
+
+func _process(_delta: float) -> void:
+	balls_count_lable.text = str(Global.balls_count)
+	fps_lable.text = str("FPS: ", Engine.get_frames_per_second())
 
 # Wysyla sygnal pauzy jak kliknieto przycisk pauzy w UI	
 func _on_pause_button_pressed() -> void:

@@ -71,4 +71,26 @@ text = "Pause"
 [node name="PauseMenu" parent="UIManager" unique_id=1599418099 instance=ExtResource("7_o6xl0")]
 visible = false
 
+[node name="BallCount" type="Label" parent="UIManager" unique_id=1659136780]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.03
+anchor_right = 0.5
+anchor_bottom = 0.1
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 100
+text = "Set In Code"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FPS" type="Label" parent="UIManager" unique_id=1732626805]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 40.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 30
+text = "FPS: "
+
 [connection signal="pressed" from="UIManager/PauseButton" to="UIManager" method="_on_pause_button_pressed"]

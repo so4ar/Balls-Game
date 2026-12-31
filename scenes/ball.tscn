@@ -1,21 +1,19 @@
 [gd_scene format=3 uid="uid://b02ynnw41oert"]
 
+[ext_resource type="PhysicsMaterial" uid="uid://ctgg8fy5gb3hm" path="res://materials/ball_material.tres" id="1_4dx81"]
 [ext_resource type="Texture2D" uid="uid://cvfbf2yhxsy1n" path="res://assets/ball.png" id="1_7s4qf"]
 [ext_resource type="Script" uid="uid://bfqmydiwjo5at" path="res://scripts/ball.gd" id="1_cxlvu"]
 [ext_resource type="AudioStream" uid="uid://cyc3ectomuk0p" path="res://sound/pickupCoin.wav" id="3_f7cbr"]
-
-[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cxlvu"]
-friction = 0.0
-bounce = 1.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_n1dj2"]
 radius = 22.022715
 
 [node name="Ball" type="RigidBody2D" unique_id=966839243]
 collision_mask = 129
-physics_material_override = SubResource("PhysicsMaterial_cxlvu")
+physics_material_override = ExtResource("1_4dx81")
 gravity_scale = 0.0
 linear_damp_mode = 1
+angular_damp_mode = 1
 script = ExtResource("1_cxlvu")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1968744878]
@@ -30,4 +28,6 @@ shape = SubResource("CircleShape2D_n1dj2")
 stream = ExtResource("3_f7cbr")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="tree_entered" from="." to="." method="_on_tree_entered"]
+[connection signal="tree_exiting" from="." to="." method="_on_tree_exiting"]
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
