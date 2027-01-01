@@ -14,5 +14,7 @@ var mouse_aim: bool = false
 var lunch_force: int = 70000
 
 # Ball Options
-var ball_size: float = 1
+var ball_size: float = 22.0
 var bounce: float = 1
+var multi_color: bool = true
+var default_color: Color = "red"

@@ -8,3 +8,4 @@ signal toggle_pause()
 
 signal change_balls_size(size: Vector2)
 signal die()
+signal ball_redraw()

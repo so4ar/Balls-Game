@@ -16,7 +16,7 @@ func _on_back_button_pressed() -> void:
 
 func _on_balls_size_value_changed(value: float) -> void:
 	Global.ball_size = value
-	EventBus.change_balls_size.emit(Vector2(value,value))
+	EventBus.change_balls_size.emit()
 	print("Ball Size: ", Global.ball_size)
 
 func _on_bounce_value_changed(value: float) -> void:
