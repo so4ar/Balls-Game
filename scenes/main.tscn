@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://qnn6rnkj8a5p" path="res://scripts/ui_manager.gd" id="6_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://7uf8klms2mep" path="res://scenes/spin_box.tscn" id="6_tefeu"]
 [ext_resource type="PackedScene" uid="uid://bmiuwrukef4fy" path="res://scenes/pause_menu.tscn" id="7_o6xl0"]
+[ext_resource type="Script" uid="uid://b6ut3tkqmlhxb" path="res://scripts/command_line.gd" id="8_tipki"]
 
 [node name="Main" type="Node2D" unique_id=549915397]
 
@@ -93,4 +94,21 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 30
 text = "FPS: "
 
+[node name="CommandLine" type="LineEdit" parent="UIManager" unique_id=656693039]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -463.0
+offset_right = 463.0
+offset_bottom = 77.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 50
+placeholder_text = "Command Line..."
+keep_editing_on_text_submit = true
+context_menu_enabled = false
+caret_blink = true
+script = ExtResource("8_tipki")
+
 [connection signal="pressed" from="UIManager/PauseButton" to="UIManager" method="_on_pause_button_pressed"]
+[connection signal="text_submitted" from="UIManager/CommandLine" to="UIManager/CommandLine" method="_on_text_submitted"]

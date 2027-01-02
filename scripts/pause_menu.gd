@@ -7,6 +7,10 @@ var ball_material = preload("res://materials/ball_material.tres")
 @onready var spawn_multi_UI = $GridContainer/SpawnMulti
 
 func _ready() -> void:
+	EventBus.toggle_pause.connect(sync_menu_with_global)
+	sync_menu_with_global()
+
+func sync_menu_with_global():
 	ball_size_UI.set_value_no_signal(Global.ball_size)
 	bounce_UI.set_value_no_signal(Global.bounce)
 	spawn_multi_UI.set_value_no_signal(Global.green_multi)
@@ -15,9 +19,7 @@ func _on_back_button_pressed() -> void:
 	EventBus.toggle_pause.emit()
 
 func _on_balls_size_value_changed(value: float) -> void:
-	Global.ball_size = value
-	EventBus.change_balls_size.emit()
-	print("Ball Size: ", Global.ball_size)
+	EventBus.change_balls_size.emit(value)
 
 func _on_bounce_value_changed(value: float) -> void:
 	Global.bounce = value

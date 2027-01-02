@@ -4,6 +4,13 @@ func _ready() -> void:
 	process_mode = Node.ProcessMode.PROCESS_MODE_ALWAYS
 
 func _process(_delta: float) -> void:
+	if Input.is_action_just_pressed("CommandLine"):
+		EventBus.toggle_command.emit()
+
+# Pod tym cały input ktory ma byc ignorowany podczas wpisywania komend
+	if Global.command_line:
+		return
+	
 	if Input.is_action_just_pressed("Pause"):
 		EventBus.toggle_pause.emit()
 

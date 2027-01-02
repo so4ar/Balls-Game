@@ -5,6 +5,7 @@ extends CanvasLayer
 
 func _ready() -> void:
 	EventBus.toggle_pause.connect(on_toggle_pause)
+	EventBus.toggle_command.connect(on_toggle_command)
 
 func _process(_delta: float) -> void:
 	balls_count_lable.text = str(Global.balls_count)
@@ -21,3 +22,14 @@ func on_toggle_pause() -> void:
 	get_tree().paused = Global.paused
 	$PauseButton.visible = !Global.paused
 	$PauseMenu.visible = Global.paused
+
+func on_toggle_command():
+	$CommandLine.visible = !$CommandLine.visible
+	Global.command_line = $CommandLine.visible
+	
+	if $CommandLine.visible:
+		print("Command Line: Show")
+		$CommandLine.clear()
+		$CommandLine.grab_focus()
+	else:
+		print("Command Line: Hide")

@@ -5,7 +5,8 @@ func _ready() -> void:
 
 signal spawn_ball(count: int)
 signal toggle_pause()
+signal toggle_command()
 
-signal change_balls_size(size: Vector2)
+signal change_balls_size(size: float)
 signal die()
 signal ball_redraw()
