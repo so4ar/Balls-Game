@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://cdxogdktcnm23" path="res://scenes/red_box.tscn" id="4_tbgi4"]
 [ext_resource type="Script" uid="uid://qnn6rnkj8a5p" path="res://scripts/ui_manager.gd" id="6_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://7uf8klms2mep" path="res://scenes/spin_box.tscn" id="6_tefeu"]
-[ext_resource type="PackedScene" uid="uid://bmiuwrukef4fy" path="res://scenes/pause_menu.tscn" id="7_o6xl0"]
 [ext_resource type="Script" uid="uid://b6ut3tkqmlhxb" path="res://scripts/command_line.gd" id="8_tipki"]
 
 [node name="Main" type="Node2D" unique_id=549915397]
@@ -59,18 +58,8 @@ position = Vector2(1046, 540)
 scale = Vector2(4.12, 0.275)
 
 [node name="UIManager" type="CanvasLayer" parent="." unique_id=995845998]
+process_mode = 3
 script = ExtResource("6_o6xl0")
-
-[node name="PauseButton" type="Button" parent="UIManager" unique_id=2125779967]
-offset_left = 39.0
-offset_top = 27.0
-offset_right = 241.0
-offset_bottom = 127.0
-theme_override_font_sizes/font_size = 67
-text = "Pause"
-
-[node name="PauseMenu" parent="UIManager" unique_id=1599418099 instance=ExtResource("7_o6xl0")]
-visible = false
 
 [node name="BallCount" type="Label" parent="UIManager" unique_id=1659136780]
 anchors_preset = -1
@@ -110,5 +99,4 @@ context_menu_enabled = false
 caret_blink = true
 script = ExtResource("8_tipki")
 
-[connection signal="pressed" from="UIManager/PauseButton" to="UIManager" method="_on_pause_button_pressed"]
 [connection signal="text_submitted" from="UIManager/CommandLine" to="UIManager/CommandLine" method="_on_text_submitted"]

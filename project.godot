@@ -20,6 +20,7 @@ config/icon="res://assets/icon.svg"
 EventBus="*uid://dr7uq3bu8fld1"
 Global="*uid://bi7rql5aurt4j"
 InputHandler="*uid://cqnm7ffoed0n"
+GameHandler="*uid://dvacsekwhw45o"
 
 [display]
 
